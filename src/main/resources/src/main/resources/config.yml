@@ -1,0 +1,10 @@
+check-seconds: 300
+timeout-ban-days: 30
+admit-ban-days: 30
+quit-ban-days: 35
+
+# Замени {player}, {days} и {reason} под команду твоего плагина банов (например LiteBans / AdvancedBan)
+timeout-ban-command: "ban {player} Не прошёл проверку за 5 минут (бан на {days} дн.)"
+admit-ban-command: "ban {player} Признание в использовании читов (бан на {days} дн.)"
+quit-ban-command: "ban {player} Выход с сервера во время проверки (бан на {days} дн.)"
+manual-ban-command: "ban {player} {reason}"
