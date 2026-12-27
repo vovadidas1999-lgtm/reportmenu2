@@ -1,0 +1,12 @@
+name: FunCheckServer
+version: 1.0.0
+main: com.example.funcheck.FunCheckPlugin
+api-version: '1.21'
+commands:
+  check:
+    description: Управление проверкой на читы
+    usage: /check <ник> | /check признан <ник> | /check confirm <ник> | /check ban <ник> [причина]
+permissions:
+  funcheck.staff:
+    description: Права на проведение проверок
+    default: op
